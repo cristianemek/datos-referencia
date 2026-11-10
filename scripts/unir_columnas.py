@@ -46,11 +46,13 @@ MERGES = {
             ]},
             {"file": "paises_divisa.csv", "columns": ["currency_code", "other_currency_codes"]},
             {"file": "paises_banderas.csv", "columns": ["flag_url", "flag_page_url", "flag_license", "flag_author", "flag_svg"]},
+            {"file": "paises_iconos.csv", "columns": ["flag_icon_svg"]},
         ],
         "order": [
             "code", "alpha3", "numeric", "name", "official_name", "capital", "demonym", "phone_prefix", "vat_prefix",
             "currency_code", "other_currency_codes", "is_eu", "region_code", "region", "subregion_code", "subregion",
             "ine_code", "latitude", "longitude", "flag_url", "flag_page_url", "flag_license", "flag_author", "flag_svg",
+            "flag_icon_svg",
         ],
     },
     "direcciones/comunidades_es.csv": {

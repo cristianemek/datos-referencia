@@ -32,7 +32,7 @@ Datos de España en CSV para reutilizar en cualquier proyecto: bancos, territori
 - [`entidades_locales_es.csv`](direcciones/entidades_locales_es.csv): ayuntamientos, diputaciones, cabildos, comarcas, mancomunidades y entidades locales menores.
 - [`nuts_es.csv`](direcciones/nuts_es.csv): regiones NUTS de España.
 - [`simbolos_es.csv`](direcciones/simbolos_es.csv): enlaces a la bandera y el escudo de comunidades, provincias y municipios en Wikimedia Commons.
-- [`paises.csv`](direcciones/paises.csv): países con códigos ISO, nombre y nombre oficial en español, capital, gentilicio, prefijos telefónico y de IVA, divisa, pertenencia a la UE, región, código INE, coordenadas y bandera en SVG.
+- [`paises.csv`](direcciones/paises.csv): países con códigos ISO, nombre y nombre oficial en español, capital, gentilicio, prefijos telefónico y de IVA, divisa, pertenencia a la UE, región, código INE, coordenadas, bandera en SVG e icono ligero de la bandera.
 - [`subdivisiones.csv`](direcciones/subdivisiones.csv): provincias, estados o regiones de 52 países.
 
 ## [calendario/](calendario/)
@@ -152,5 +152,6 @@ Los scripts no necesitan argumentos.
 - La selección, la limpieza y las correcciones de los datos tienen licencia [CC BY 4.0](LICENSES/CC-BY-4.0.txt): se pueden reutilizar citando este repositorio.
 - Los datos de terceros conservan la licencia de su fuente, indicada en [FUENTES.md](FUENTES.md); las que exigen incluir su texto están en [`LICENSES/`](LICENSES/). Hay que tener en cuenta sobre todo:
   - las banderas y los escudos, que llevan la licencia de cada fichero de Wikimedia Commons;
+  - los iconos de bandera de `paises.csv`, de [country-flag-icons](https://gitlab.com/catamphetamine/country-flag-icons), con licencia MIT, que obliga a conservar su [aviso de copyright y de permiso](LICENSES/MIT-country-flag-icons.txt);
   - las fiestas locales de Galicia (CC BY-SA 4.0) y de la Región de Murcia (no comercial en 2026);
   - los datos del Banco de España, que se pueden reproducir sin alterarlos y citando la fuente.

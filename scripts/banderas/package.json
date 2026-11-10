@@ -6,6 +6,7 @@
   "type": "commonjs",
   "dependencies": {
     "@resvg/resvg-js": "2.6.2",
+    "country-flag-icons": "1.6.20",
     "svgo": "4.1.0"
   }
 }
