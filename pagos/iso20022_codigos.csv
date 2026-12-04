@@ -146,6 +146,7 @@ ExternalCategoryPurpose1Code,INTC,IntraCompanyPayment,"Transaction is an intra-c
 ExternalCategoryPurpose1Code,INTE,Interest,Transaction is the payment of interest.
 ExternalCategoryPurpose1Code,LBOX,LockboxTransactions,Transaction is related to identify cash handling via Night Safe or Lockbox by bank or vendor on behalf of a physical store.
 ExternalCategoryPurpose1Code,LOAN,Loan,Transaction is related to the transfer of a loan to a borrower.
+ExternalCategoryPurpose1Code,MCCS,Mastercard,Settlement of Mastercard Card transactions.
 ExternalCategoryPurpose1Code,MP2B,Commercial,Mobile P2B Payment
 ExternalCategoryPurpose1Code,MP2P,Consumer,Mobile P2P Payment
 ExternalCategoryPurpose1Code,OTHR,OtherPayment,Other payment purpose.
@@ -163,7 +164,9 @@ ExternalCategoryPurpose1Code,TAXS,TaxPayment,Transaction is the payment of taxes
 ExternalCategoryPurpose1Code,TOPG,CashManagementTopAccount,"Classification: Cash Management. Transaction relates to a cash management instruction, requesting to top the account of the Creditor above a certain floor amount, up to a target or zero balance. The floor amount, if not pre-agreed by the parties involved, may be specified."
 ExternalCategoryPurpose1Code,TRAD,Trade,Transaction is related to the payment of a trade finance transaction.
 ExternalCategoryPurpose1Code,TREA,TreasuryPayment,Transaction is related to treasury operations. E.g. financial contract settlement.
+ExternalCategoryPurpose1Code,UPIS,UnionPayCard,Settlement of UnionPay Card transactions.
 ExternalCategoryPurpose1Code,VATX,ValueAddedTaxPayment,Transaction is the payment of value added tax.
+ExternalCategoryPurpose1Code,VISS,Visa,Settlement of Visa Card transactions.
 ExternalCategoryPurpose1Code,VOST,CrossborderMIPayments,Transaction to be processed as a domestic payment instruction originated from a foreign bank.
 ExternalCategoryPurpose1Code,WHLD,WithHolding,Transaction is the payment of withholding tax.
 ExternalCategoryPurpose1Code,ZABA,CashManagementZeroBalanceAccount,"Transaction relates to a cash management instruction, requesting to zero balance the account of the Debtor. Zero Balance Accounts empty or fill the balances in accounts at the same bank, in the same country into or out of a main account each day."
@@ -669,6 +672,8 @@ ExternalStatusReason1Code,BE20,InvalidNameLength,Name length exceeds local rules
 ExternalStatusReason1Code,BE21,MissingName,Name missing or invalid. Generic usage if cannot specifically identify debtor or creditor.
 ExternalStatusReason1Code,BE22,MissingCreditorName,Creditor name is missing
 ExternalStatusReason1Code,BE23,AccountProxyInvalid,"Phone number or email address, or any other proxy, used as the account proxy is unknown or invalid."
+ExternalStatusReason1Code,BE24,InvalidTownName,"Town / city name is missing, invalid, or does not comply with the applicable address validation rules."
+ExternalStatusReason1Code,BE25,InvalidAddressData,"One or more mandatory components of a postal address are missing, invalid, or inconsistent with the applicable market or regulatory requirements."
 ExternalStatusReason1Code,CERI,CheckERI,Credit transfer is not tagged as an Extended Remittance Information (ERI) transaction but contains ERI.
 ExternalStatusReason1Code,CH03,RequestedExecutionDateOrRequestedCollectionDateTooFarInFuture,Value in Requested Execution Date or Requested Collection Date is too far in the future
 ExternalStatusReason1Code,CH04,RequestedExecutionDateOrRequestedCollectionDateTooFarInPast,Value in Requested Execution Date or Requested Collection Date is too far in the past
@@ -833,8 +838,8 @@ ExternalStatusReason1Code,REPR,RTPReceivedCanBeProcessed,Request-to-pay has been
 ExternalStatusReason1Code,RF01,NotUniqueTransactionReference,Transaction reference is not unique within the message.
 ExternalStatusReason1Code,RQNR,RequestNotRecognized,"Payer did not recognize the request from Payee Participant,"
 ExternalStatusReason1Code,RR01,MissingDebtorAccountOrIdentification,Specification of the debtor’s account or unique identification needed for reasons of regulatory requirements is insufficient or missing
-ExternalStatusReason1Code,RR02,MissingDebtorNameOrAddress,Specification of the debtor’s name and/or address needed for regulatory requirements is insufficient or missing.
-ExternalStatusReason1Code,RR03,MissingCreditorNameOrAddress,Specification of the creditor’s name and/or address needed for regulatory requirements is insufficient or missing.
+ExternalStatusReason1Code,RR02,MissingDebtorNameOrAddress,"Specification of the debtor's name and/or postal address required by regulatory requirements or the relevant payment market infrastructure is insufficient, incomplete or missing."
+ExternalStatusReason1Code,RR03,MissingCreditorNameOrAddress,"Specification of the creditor's name and/or postal address required by regulatory requirements or the relevant payment market infrastructure is insufficient, incomplete or missing."
 ExternalStatusReason1Code,RR04,RegulatoryReason,Regulatory Reason
 ExternalStatusReason1Code,RR05,RegulatoryInformationInvalid,"Regulatory or Central Bank Reporting information missing, incomplete or invalid."
 ExternalStatusReason1Code,RR06,TaxInformationInvalid,"Tax information missing, incomplete or invalid."

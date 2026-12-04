@@ -1226,7 +1226,6 @@ bank_code,name,entity_type,registered_on,deregistered_on,reason,successor_code,s
 6899,PAYNOPAIN FINANCIAL SERVICES S.L.,entidad_pago_exenta,2020-05-12,2022-09-06,Por transformación en otro tipo de entidad,,
 6906,"NOSTER FINANCE, S.L.",proveedor_informacion_cuentas,2021-04-30,2021-12-22,Revocación de la inscripción por renuncia expresa,,
 6908,"GLOBAL 81 ESPAÑA, S.L.",entidad_pago_exenta,2021-06-10,2022-12-21,Revocación de la inscripción por renuncia expresa,,
-6912,"KEY CURRENCY, S.L.",entidad_pago_exenta,2021-07-20,2024-08-21,Por transformación en otro tipo de entidad,,
 6921,"GS GESTION FINTECH APPS, SOCIEDAD LIMITADA",proveedor_informacion_cuentas,2022-07-07,2024-04-04,Revocación de la inscripción por renuncia expresa,,
 7861,"LICO CORPORACION, S.A.",sociedad_dominante_entidad_credito,2006-10-13,2015-12-11,Por cambio de objeto social de la entidad con código 4713.,,
 7862,"CARTUJA CORPORACION EMPRESARIAL, S.A.",sociedad_dominante_entidad_credito,2007-03-01,2009-09-22,Por cambio de objeto social de la entidad con código 8817.,,
